@@ -4477,7 +4477,7 @@ dependencies = [
  "quinn-udp",
  "rustc-hash",
  "rustls 0.23.45",
- "socket2 0.6.5",
+ "socket2 0.5.10",
  "thiserror",
  "tokio",
  "tracing",
@@ -4516,7 +4516,7 @@ dependencies = [
  "cfg_aliases",
  "libc",
  "once_cell",
- "socket2 0.6.5",
+ "socket2 0.5.10",
  "tracing",
  "windows-sys 0.61.2",
 ]
@@ -6410,7 +6410,7 @@ dependencies = [
 [[package]]
 name = "zarr-datafusion"
 version = "0.1.1"
-source = "git+https://github.com/tomwhite/zarr-datafusion?rev=33fc6ca#33fc6caaad0435dcb8055ed03514e9cc5bc6d72a"
+source = "git+https://github.com/stratoscale-io/zarr-datafusion?rev=9339009#9339009e5ac8c3f8efff4ba64044fe4341ad7a36"
 dependencies = [
  "arrow",
  "async-trait",
