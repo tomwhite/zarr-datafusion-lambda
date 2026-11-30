@@ -221,9 +221,6 @@ tag for the Rust crates and the dispatchers, so that the client and
 dispatchers come from the same release. zarr-datafusion is built
 from a pinned commit on GitHub.
 
-zarr-datafusion comes from a fork, <https://github.com/tomwhite/zarr-datafusion>,
-pinned to a commit, until the changes it carries are merged upstream.
-
 ### Releasing
 
 Set the version in `pyproject.toml` (`0.1.0.devN` for now), run `uv lock`, update the README,
