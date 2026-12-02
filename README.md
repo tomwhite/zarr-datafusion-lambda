@@ -227,7 +227,10 @@ Set the version in `pyproject.toml` (`0.1.0.devN` for now), run `uv lock`, updat
 and push a tag of the same version prefixed with `v`. The release workflow
 builds the dispatchers' and fragment's zips, and wheels for Linux x86-64 and
 arm64 and macOS arm64 carrying the zips' checksums, then attaches them all to
-a GitHub release.
+a GitHub release. It builds with no caches, and with the Rust toolchain, cargo
+lambda and maturin at pinned versions. It attests every file it attaches, so
+`gh attestation verify <file> --repo tomwhite/zarr-datafusion-lambda` checks a
+file came from this workflow.
 
 ## AI usage
 
