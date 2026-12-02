@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Keeps the actions' commit SHAs, and the versions beside them, current.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
