@@ -44,14 +44,14 @@ Deploy the lambdas from the latest release:
 
 ```shell
 export AWS_REGION=us-east-1
-export UV_FIND_LINKS=https://github.com/tomwhite/zarr-datafusion-lambda/releases/expanded_assets/v0.1.0.dev3
+export UV_FIND_LINKS=https://github.com/tomwhite/zarr-datafusion-lambda/releases/expanded_assets/v0.1.0.dev4
 uvx --python 3.12 zarr-datafusion-lambda deploy
 ```
 
 Download the notebook, and open it in Jupyter:
 
 ```shell
-curl -LO https://raw.githubusercontent.com/tomwhite/zarr-datafusion-lambda/v0.1.0.dev3/examples/quickstart.ipynb
+curl -LO https://raw.githubusercontent.com/tomwhite/zarr-datafusion-lambda/v0.1.0.dev4/examples/quickstart.ipynb
 uv run --no-project --python 3.12 --with zarr-datafusion-lambda --with "map-lambda[diagnostics]" --with jupyterlab --with ipywidgets --with pandas jupyter lab quickstart.ipynb
 ```
 
@@ -118,7 +118,7 @@ and map-lambda from PyPI:
 
 ```shell
 export AWS_REGION=us-east-1
-export UV_FIND_LINKS=https://github.com/tomwhite/zarr-datafusion-lambda/releases/expanded_assets/v0.1.0.dev3
+export UV_FIND_LINKS=https://github.com/tomwhite/zarr-datafusion-lambda/releases/expanded_assets/v0.1.0.dev4
 uvx --python 3.12 zarr-datafusion-lambda deploy --allow-bucket <bucket>
 uvx --python 3.12 zarr-datafusion-lambda list      # what is deployed
 uvx --python 3.12 zarr-datafusion-lambda delete    # when you're finished; the bucket and its data stay
