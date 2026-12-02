@@ -44,7 +44,7 @@ jobs:
       - run: uv tool install cargo-lambda==1.9.2
       - run: uv run --no-sync python -m map_lambda.deploy --spec zarr_datafusion_lambda/deploy.toml build dist
       - run: cp zarr_datafusion_lambda/*.sha256 dist/
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: zips
           path: dist
@@ -79,7 +79,7 @@ jobs:
           rust-toolchain: ${{ env.RUST_TOOLCHAIN }}
           maturin-version: v1.16.0
           args: --release --locked --out dist
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: wheel-${{ matrix.os }}-${{ matrix.target }}
           path: dist
